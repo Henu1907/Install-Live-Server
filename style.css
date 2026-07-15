@@ -1,0 +1,7 @@
+body{margin:0;font-family:Arial;background:linear-gradient(#ff9acb,#ffddee);overflow:hidden;text-align:center}
+.card{display:none;padding:30px}
+.active{display:block}
+.photo{width:220px;height:220px;border-radius:50%;object-fit:cover;border:6px solid white}
+button{padding:14px 28px;margin:10px;border:none;border-radius:50px;background:#ff3b7f;color:#fff;font-size:18px;cursor:pointer}
+.heart{position:fixed;color:red;font-size:22px;animation:fall 5s linear forwards}
+@keyframes fall{from{transform:translateY(-10vh)}to{transform:translateY(110vh)}}
